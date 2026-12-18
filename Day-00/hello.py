@@ -1,0 +1,6 @@
+print("Hello, World!")
+print("My name is Syed Mohiuddin")
+print("I am an Information Technology student")
+print("I am learning Python Backend Development")
+print("Today is Day 0 of my 90-day journey!")
+print("My goal is to become a Software Engineer")
